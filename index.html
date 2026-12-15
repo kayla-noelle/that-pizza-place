@@ -4,10 +4,11 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Craving pizza in Carlsbad? Come get the pizza that was voted best in north county in 2025 &amp; 2026!" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <title>that-pizza-place</title>
+    <title>That Pizza Place | Best Pizza in Carlsbad, CA</title>
   </head>
   <body>
     <div id="root"></div>
@@ -15,17 +16,17 @@
 
     <!-- Static copies of the React forms below so Netlify's deploy-time bot can detect their fields. -->
     <form name="contact" method="POST" netlify="true" hidden>
-      <input type="text" name="fullName" />
-      <input type="email" name="email" />
-      <textarea name="message"></textarea>
+      <label>Full Name <input type="text" name="fullName" /></label>
+      <label>Email <input type="email" name="email" /></label>
+      <label>Message <textarea name="message"></textarea></label>
     </form>
 
     <form name="community-fundraising" method="POST" netlify="true" hidden>
-      <input type="text" name="fullName" />
-      <input type="text" name="organization" />
-      <input type="date" name="fundraisingDate" />
-      <input type="email" name="email" />
-      <textarea name="message"></textarea>
+      <label>Full Name <input type="text" name="fullName" /></label>
+      <label>Organization/Entity Name <input type="text" name="organization" /></label>
+      <label>Desired Fundraising Date <input type="date" name="fundraisingDate" /></label>
+      <label>Email <input type="email" name="email" /></label>
+      <label>Message <textarea name="message"></textarea></label>
     </form>
   </body>
 </html>

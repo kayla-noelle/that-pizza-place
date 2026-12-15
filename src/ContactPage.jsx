@@ -28,9 +28,9 @@ export default function ContactPage() {
               <br /><br />
               HOURS
               <br />
-              Sun-Thurs : 11am-9pm
+              Sun-Thurs : 11am-8pm
               <br />
-              Fri-Sat: 11am-10pm
+              Fri-Sat: 11am-9pm
             </p>
           </div>
           <div className="contact-page-map">

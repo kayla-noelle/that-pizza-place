@@ -30,6 +30,16 @@ export default function Footer() {
           </div>
         </div>
       </div>
+
+      <div className="footer-bottom">
+        <p>© 2026 That Pizza Place. All rights reserved.</p>
+        <p>
+          Built by{' '}
+          <a href="https://www.kayla-noelle.com/" target="_blank" rel="noreferrer">
+            Kayla Noelle<span className="visually-hidden"> (opens in a new tab)</span>
+          </a>
+        </p>
+      </div>
     </footer>
   )
 }
