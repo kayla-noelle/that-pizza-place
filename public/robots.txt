@@ -1,0 +1,125 @@
+# Robots.txt for That Pizza Place (thatpizzaplacecarlsbad.com)
+
+# Configured to welcome traditional search engines and AI search crawlers
+
+
+
+# Default rule for all standard web crawlers
+
+User-agent: *
+
+Allow: /
+
+
+
+# Major Search Engine Bots
+
+User-agent: Googlebot
+
+Allow: /
+
+
+
+User-agent: Bingbot
+
+Allow: /
+
+
+
+# OpenAI (ChatGPT Search & Training)
+
+User-agent: OAI-SearchBot
+
+Allow: /
+
+
+
+User-agent: GPTBot
+
+Allow: /
+
+
+
+User-agent: ChatGPT-User
+
+Allow: /
+
+
+
+# Google AI (Gemini & AI Overviews)
+
+User-agent: Google-Extended
+
+Allow: /
+
+
+
+# Anthropic (Claude)
+
+User-agent: ClaudeBot
+
+Allow: /
+
+
+
+User-agent: Claude-Web
+
+Allow: /
+
+
+
+User-agent: anthropic-ai
+
+Allow: /
+
+
+
+# Perplexity AI
+
+User-agent: PerplexityBot
+
+Allow: /
+
+
+
+User-agent: Perplexity-User
+
+Allow: /
+
+
+
+# Apple (Apple Intelligence & Siri)
+
+User-agent: Applebot
+
+Allow: /
+
+
+
+User-agent: Applebot-Extended
+
+Allow: /
+
+
+
+# Meta AI
+
+User-agent: meta-externalagent
+
+Allow: /
+
+
+
+# Common Crawl (Used by multiple AI foundation models)
+
+User-agent: CCBot
+
+Allow: /
+
+
+
+# Sitemap & LLM Context File Locations
+
+Sitemap: https://www.thatpizzaplacecarlsbad.com/sitemap.xml
+
+LLMs-Txt: https://www.thatpizzaplacecarlsbad.com/llms.txt

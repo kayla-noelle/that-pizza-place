@@ -25,9 +25,8 @@ export default function Community() {
           <Link
             to="/community"
             className="community-btn btn-outline-light btn-solid-light"
-            aria-label="Learn more about our community involvement"
           >
-            Learn More
+            Learn More<span className="visually-hidden"> about our community involvement</span>
           </Link>
         </div>
       </div>
