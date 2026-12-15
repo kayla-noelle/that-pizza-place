@@ -1,0 +1,190 @@
+{
+  "$schema": "https://schema.org",
+  "version": "1.0",
+  "generated_at": "2026-12-14",
+  "business": {
+    "name": "That Pizza Place",
+    "legal_name": "That Pizza Place Carlsbad",
+    "description": "Family-friendly neighborhood pizzeria in Carlsbad, CA serving hand-tossed pizzas, specialty pies, calzones, hot and cold sandwiches, wings, salads, and lunch specials.",
+    "url": "https://www.thatpizzaplacecarlsbad.com",
+    "llms_txt": "https://www.thatpizzaplacecarlsbad.com/llms.txt",
+    "phone": "+1-760-434-3171",
+    "email": "tony@thatpizzaplacecarlsbad.com",
+    "price_range": "$$",
+    "cuisines": [
+      "Pizza",
+      "Italian",
+      "American"
+    ],
+    "location": {
+      "street_address": "2622 El Camino Real Ste B",
+      "city": "Carlsbad",
+      "state": "CA",
+      "postal_code": "92008",
+      "country": "US",
+      "coordinates": {
+        "latitude": 33.1753,
+        "longitude": -117.3284
+      }
+    },
+    "hours": [
+      {
+        "days": [
+          "Sunday",
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday"
+        ],
+        "open": "11:00",
+        "close": "20:00"
+      },
+      {
+        "days": [
+          "Friday",
+          "Saturday"
+        ],
+        "open": "11:00",
+        "close": "21:00"
+      }
+    ],
+    "services": {
+      "dine_in": true,
+      "takeout": true,
+      "delivery": true,
+      "catering": true,
+      "reservations": false,
+      "table_hold_policy": "Up to 15 minutes for arriving parties"
+    },
+    "dietary_options": [
+      "Gluten-Free Crust (Small and Large)",
+      "Vegan Cheese Topping"
+    ]
+  },
+  "catalog": [
+    {
+      "category": "Specialty Pizzas",
+      "items": [
+        {
+          "id": "pizza-tpp-combo",
+          "name": "TPP Combo",
+          "description": "Pepperoni, ham, salami, sausage, mushrooms, olives, and bell peppers.",
+          "url": "https://www.thatpizzaplacecarlsbad.com/menu",
+          "available": true
+        },
+        {
+          "id": "pizza-bbq-chicken",
+          "name": "BBQ Chicken Pizza",
+          "description": "House-made BBQ sauce, chicken breast, red onion, and cilantro.",
+          "url": "https://www.thatpizzaplacecarlsbad.com/menu",
+          "available": true
+        },
+        {
+          "id": "pizza-chicken-pesto",
+          "name": "Chicken Pesto Pizza",
+          "description": "House-made pesto, chicken breast, red onion, feta, and artichoke hearts.",
+          "url": "https://www.thatpizzaplacecarlsbad.com/menu",
+          "available": true
+        },
+        {
+          "id": "pizza-south-of-the-border",
+          "name": "South of the Border Pizza",
+          "description": "Tomatillo base, carne asada, onions, jalape\u00f1os, avocado crema, and cilantro.",
+          "url": "https://www.thatpizzaplacecarlsbad.com/menu",
+          "available": true
+        },
+        {
+          "id": "pizza-meat-lovers",
+          "name": "Meat Lovers Pizza",
+          "description": "Salami, pepperoni, meatballs, and sausage.",
+          "url": "https://www.thatpizzaplacecarlsbad.com/menu",
+          "available": true
+        }
+      ]
+    },
+    {
+      "category": "Calzones",
+      "items": [
+        {
+          "id": "calzone-house",
+          "name": "Stuffed Calzones",
+          "description": "Stuffed with ricotta, house cheese blend, and red sauce. Available in TPP Combo, Sausage, Ham & Cheese, Veggie, or Build Your Own.",
+          "url": "https://www.thatpizzaplacecarlsbad.com/menu",
+          "available": true
+        }
+      ]
+    },
+    {
+      "category": "Hot & Cold Sandwiches",
+      "items": [
+        {
+          "id": "sandwich-chicken-parm",
+          "name": "Chicken Parmesan Sandwich",
+          "description": "Breaded chicken breast with marinara and melted cheese, served with house-made pickles and chips.",
+          "url": "https://www.thatpizzaplacecarlsbad.com/menu",
+          "available": true
+        },
+        {
+          "id": "sandwich-julian-sayin",
+          "name": "The Julian Sayin' (Chickey)",
+          "description": "Signature chicken sandwich served with house-made pickles and chips.",
+          "url": "https://www.thatpizzaplacecarlsbad.com/menu",
+          "available": true
+        },
+        {
+          "id": "sandwich-italian-sub",
+          "name": "Italian Sub",
+          "description": "Classic Italian deli meats and cheese served with house-made pickles and chips.",
+          "url": "https://www.thatpizzaplacecarlsbad.com/menu",
+          "available": true
+        },
+        {
+          "id": "sandwich-meatball",
+          "name": "Meatball Sandwich",
+          "description": "House meatballs, marinara, and melted cheese served with house-made pickles and chips.",
+          "url": "https://www.thatpizzaplacecarlsbad.com/menu",
+          "available": true
+        },
+        {
+          "id": "sandwich-california-deli",
+          "name": "California Deli Sub",
+          "description": "Cold deli sub served with house-made pickles and chips.",
+          "url": "https://www.thatpizzaplacecarlsbad.com/menu",
+          "available": true
+        }
+      ]
+    },
+    {
+      "category": "Wings & Sides",
+      "items": [
+        {
+          "id": "wings-bone-in",
+          "name": "Bone-In Wings",
+          "description": "Available in 6, 12, or 18 pieces with House BBQ, Garlic Parmesan, Honey Sriracha, or Buffalo sauces.",
+          "url": "https://www.thatpizzaplacecarlsbad.com/menu",
+          "available": true
+        },
+        {
+          "id": "side-garlic-bread",
+          "name": "Garlic Bread & Breadsticks",
+          "description": "Freshly baked garlic bread and breadsticks.",
+          "url": "https://www.thatpizzaplacecarlsbad.com/menu",
+          "available": true
+        }
+      ]
+    },
+    {
+      "category": "Specials",
+      "items": [
+        {
+          "id": "special-lunch",
+          "name": "Weekday Lunch Special",
+          "description": "Available Monday\u2013Friday from 11:00 AM to 3:00 PM. Includes a 2-topping 6-inch pizza, choice of salad (Garden, Caesar, or House), and a fountain drink.",
+          "availability_schedule": "Monday-Friday 11:00-15:00",
+          "url": "https://www.thatpizzaplacecarlsbad.com/menu",
+          "available": true
+        }
+      ]
+    }
+  ]
+}
